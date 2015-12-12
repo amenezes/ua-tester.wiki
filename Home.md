@@ -26,3 +26,9 @@ Some preconfigured files with various user-agent string.
 ### Screenshot:
 
 Show help.
+
+![ua-tester -h](https://github.com/amenezes/ua-tester/blob/master/images/ua-tester_help.png)
+
+Possible user-agent restricted by target.
+
+![ua-tester -u <target> (possible blocked ua)](https://github.com/amenezes/ua-tester/blob/master/images/ua-tester_possible_ua_block.png)
