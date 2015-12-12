@@ -26,4 +26,3 @@ Some preconfigured files with various user-agent string.
 ### Screenshot:
 
 Show help.
-![ua-tester -h / ua-tester --help](https://www.dropbox.com/s/hxf8tlfxipoqx63/ua-tester_help.png?dl=0)
