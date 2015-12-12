@@ -32,3 +32,7 @@ Show help.
 Possible user-agent restricted by target.
 
 ![ua-tester -u <target> (possible blocked ua)](https://github.com/amenezes/ua-tester/blob/master/images/ua-tester_possible_ua_block.png)
+
+Sucessfull scan target.
+
+![ua-tester -u <target> (sucessfull scan)](https://github.com/amenezes/ua-tester/blob/master/images/ua-tester_sucessfull_scan_png.png)
