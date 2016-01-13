@@ -23,6 +23,28 @@ Some preconfigured files with various user-agent string.
 
 ***
 
+### Installation Help:
+
+If you have some problem when try build the gems follow the next steps, making sure that packages below are installed on your system.
+
+> Debian / Ubuntu
+ - unzip
+ - ruby language (minimum version 1.9.3)
+ - bundler gem
+ - build-essential
+ - ruby-dev
+ - zlib1g-dev
+ - patch
+
+> Fedora
+ - unzip
+ - rubygem-nokogiri
+ - nokogiri
+ - gcc
+ - ruby-devel
+ - zlib-devel
+
+***
 ### Screenshot:
 
 General use.
