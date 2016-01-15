@@ -27,6 +27,10 @@ Some preconfigured files with various user-agent string.
 
 If you have some problem when try build the gems follow the next steps, making sure that packages below are installed on your system.
 
+> General
+
+If you have some trouble with ruby version present in your system I suggest that you use RVM <http://rvm.io/>
+
 > Debian / Ubuntu
  - unzip
  - ruby language (minimum version 1.9.3)
