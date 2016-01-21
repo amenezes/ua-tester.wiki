@@ -11,6 +11,7 @@ All the source code, when:
 * save_csv.rb:
 * scan.rb:
 * ua-tester.rb:
+* uactl.rb:
 * utils.rb:
 
  - /config:
