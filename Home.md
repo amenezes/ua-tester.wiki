@@ -4,22 +4,23 @@
 
 
 ### Directories:
- - /bin:
-All the source code, when:
-* cmd_print.rb:
-* http_request.rb:
-* save_csv.rb:
-* scan.rb:
-* ua-tester.rb:
-* uactl.rb:
-* utils.rb:
 
- - /config:
+- /bin:
+All the source code, when:
+  - cmd_print.rb:
+  - http_request.rb:
+  - save_csv.rb:
+  - scan.rb:
+  - ua-tester.rb:
+  - uactl.rb:
+  - utils.rb:
+
+- /config:
 The basic template to analysis http response headers and to make http request.
 
- - /doc: The rdoc.
+- /doc: The rdoc.
 
- - /signatures:
+- /signatures:
 Some preconfigured files with various user-agent string.
 
 ***
